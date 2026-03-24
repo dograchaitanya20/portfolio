@@ -60,6 +60,7 @@
   height: 210px;
   object-fit: cover;
   display: block;
+  border-radius: 12px;
 }
 
 .card:hover {

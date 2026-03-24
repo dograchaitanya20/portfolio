@@ -172,6 +172,9 @@ const TechStack = () => {
     { name: "AI & Machine Learning", description: "Model integration, NLP, prediction systems" },
     { name: "DevOps & CI/CD", description: "GitHub Actions, deployment, testing workflows" },
     { name: "Collaboration", description: "Agile, code reviews, teamwork" },
+    { name: "UI/UX Design", description: "Figma, responsive design, user experience" },
+    { name: "Database Management", description: "MongoDB, PostgreSQL, data modeling" },
+    { name: "Version Control", description: "Git, GitHub, branching strategies" },
   ];
 
   return (
