@@ -31,15 +31,18 @@
   cursor: pointer;
 }
 .navbar-connect {
-  position: absolute;
   display: none;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
   font-size: 15px;
   letter-spacing: 1px;
   font-weight: 500;
 }
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 .navbar-title {
   font-weight: 700;
   font-size: 14px;

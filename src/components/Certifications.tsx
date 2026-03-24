@@ -52,7 +52,7 @@ const Certifications = () => {
                     <div className="cert-card" key={certIndex}>
                       <img src={cert.image} alt={cert.title} />
                       <h3>{cert.title}</h3>
-                      <p>{cert.issuer}</p>
+                      {/* <p>{cert.issuer}</p> */}
                       <button 
                         className="view-cert-btn" 
                         onClick={() => window.open(cert.image, '_blank')}

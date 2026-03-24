@@ -5,6 +5,7 @@ const Contact = () => {
     <div className="contact-section section-container" id="contact">
       <div className="contact-container">
         <h3>Contact</h3>
+        <p className="contact-email">Email: <a href="mailto:dograchaitanya3@mail.com">dograchaitanya3@mail.com</a></p>
         <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
           <label>
             Name
