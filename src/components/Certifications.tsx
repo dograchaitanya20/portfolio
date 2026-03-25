@@ -3,32 +3,32 @@ import "./styles/Certifications.css";
 const certifications = [
   {
     image: "/images/cert1.webp",
-    title: "Certification 1",
+    title: "Coursera",
     // issuer: "Issuer Name"
   },
   {
     image: "/images/cert2.webp",
-    title: "Certification 2",
+    title: "IBM",
     // issuer: "Issuer Name"
   },
   {
     image: "/images/cert3.webp",
-    title: "Certification 3",
+    title: "HackerRank",
     // issuer: "Issuer Name"
   },
   {
     image: "/images/cert4.webp",
-    title: "Certification 4",
+    title: "NPTEL",
     // issuer: "Issuer Name"
   },
   {
     image: "/images/cert5.webp",
-    title: "Certification 5",
+    title: "Google",
     // issuer: "Issuer Name"
   },
   {
     image: "/images/cert6.webp",
-    title: "Certification 6",
+    title: "CSE PathShala",
     // issuer: "Issuer Name"
   }
 ];

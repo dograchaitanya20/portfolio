@@ -5,7 +5,7 @@ const educationTimeline = [
   {
     degree: "Bachelor of Technology (Computer Science and Engineering)",
     institution: "Lovely Professional University, Punjab, India",
-    detail: "CGPA: 8.6",
+    detail: "CGPA: 8.68",
     duration: "August 2023 – Present",
     icon: <FaGraduationCap />
   },

@@ -14,7 +14,7 @@ const achievements = [
   {
     title: "Research Paper Published",
     description:
-      "Research paper accepted for publication, showcasing analytical and problem-solving abilities in the technical domain."
+      "Research paper accepted for publication 'The Evolution of File Systems: From FAT to ZFS'."
   }
 ];
 
